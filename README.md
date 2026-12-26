@@ -8,7 +8,7 @@ The system helps simplify banking operations by providing an organized and secur
 
 ## ✨ Features
 
-* Create a new bank account
+*Create a new bank account
 * View account details
 * Update customer information
 * Deposit money
