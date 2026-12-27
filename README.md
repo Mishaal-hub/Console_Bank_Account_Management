@@ -6,7 +6,7 @@ The **Bank Account Management System** is a software application designed to man
 
 The system helps simplify banking operations by providing an organized and secure way to manage account and transaction information.
 
-## ✨ Features
+## ✨ Features 
 
 *Create a new bank account
 * View account details
